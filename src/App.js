@@ -7,6 +7,7 @@ import useCurrencyRates from "./useCurrencyRates";
 
 //test comment
 //test 2
+//test 3
 
 function App() {
   const [amount, setAmount] = useState("");
