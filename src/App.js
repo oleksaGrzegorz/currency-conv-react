@@ -5,6 +5,9 @@ import Form from "./Form";
 import Clock from "./Clock";
 import useCurrencyRates from "./useCurrencyRates";
 
+//test comment
+//test 2
+
 function App() {
   const [amount, setAmount] = useState("");
   const [currency, setCurrency] = useState("");
